@@ -13,7 +13,7 @@ idea per slide.
 A one-person frontier lab. Welcoming the first independent grader.
 
 > Note: This is Rubinstein Productions' small frontier lab. Today we welcome
-> Justin into the one seat the builder cannot fill.
+> Subject 1 into the one seat the builder cannot fill.
 
 ---
 

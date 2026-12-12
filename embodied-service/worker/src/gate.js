@@ -22,7 +22,7 @@ export const GATE = {
   experimental: true,
   phase: "A",
   // The independent grader seat. Status moves invited -> accepted -> graded.
-  grader: { name: "Justin Joseph Taylor", status: "invited" },
+  grader: { name: "Subject 1", status: "invited" },
   // Phase A floor, shipped: durable per-IP rate limit, daily token spend cap,
   // same-origin-default CORS, generic client errors, upstream timeout.
   owed: [
