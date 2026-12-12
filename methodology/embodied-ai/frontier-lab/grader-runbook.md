@@ -1,6 +1,6 @@
 # Grader runbook
 
-For Justin, once the seat is accepted. Everything runs from the repo on the
+For Subject 1, once the seat is accepted. Everything runs from the repo on the
 branch `claude/embodied-ai-somatic-map-vfet1g`, in `embodied-service/`.
 
 ## Setup

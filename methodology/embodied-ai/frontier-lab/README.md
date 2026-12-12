@@ -30,6 +30,6 @@ Everything lives in the `risaac09/alchemy` repo on the branch
 
 ## The seat
 
-The independent grader seat is held, pending acceptance, by **Justin Joseph
-Taylor**. The status lives in the service at `embodied-service/worker/src/gate.js`
+The independent grader seat is held, pending acceptance, by **Subject 1**.
+The status lives in the service at `embodied-service/worker/src/gate.js`
 and moves invited, then accepted, then graded.

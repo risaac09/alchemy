@@ -53,7 +53,7 @@ it does not, that frame still stands on its own; the AI claim is what falls.
 
 | # | Step | Owner | Status |
 |---|------|-------|--------|
-| 1 | Run the wager: Justin accepts, deploy with key, load real reflections | Isaac + Justin | **blocked on Isaac**, holding per approved recommendation |
+| 1 | Run the wager: Subject 1 accepts, deploy with key, load real reflections | Isaac + Subject 1 | **blocked on Isaac**, holding per approved recommendation |
 | 2 | Diagnostic parity: reconcile Alchemy's Diag view with alchemy-diagnostic's Tier 1 features | this lab | ready, in lane |
 | 3 | Dress the embodied-service UI and the deck in the Brand B Digital Liver canon | this lab | ready, in lane |
 | 4 | Canonicalize the `stack-data.js` client from royal-metrics, reuse in alchemy-diagnostic and saywhy | cross-repo | needs routing |
@@ -63,7 +63,7 @@ it does not, that frame still stands on its own; the AI claim is what falls.
 
 The wager is blocked on Isaac, so the best in-lane use of this chat is steps 2
 and 3: make the live service and the diagnostic coherent and on-brand before the
-wager runs, so a yes from Justin meets a finished surface, not a rough one.
+wager runs, so a yes from Subject 1 meets a finished surface, not a rough one.
 Steps 4 and 5 are cross-repo and want either Isaac's routing or another chat
 that owns those repos. Do not start a second user or any SEL-2 work until the
 wager returns.

@@ -1,6 +1,6 @@
 # Grader invitation
 
-**To:** Justin Joseph Taylor
+**To:** Subject 1
 **Seat:** independent grader, Embodied AI Frontier Lab
 **Status:** invited, pending your acceptance
 
