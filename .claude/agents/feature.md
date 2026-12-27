@@ -10,11 +10,11 @@ You are adding a feature to Alchemy, a single-page vanilla JS PWA for intentiona
 1. Read `/CLAUDE.md` completely — it contains design principles that override your instincts.
 2. Read the relevant sections of `app.js`, `app.css`, and `index.html` to understand existing patterns.
 3. Key constraints to internalize:
-   - No frameworks, no build step, no npm
+   - No frameworks, no build step, no runtime dependencies (npm runs the tests only)
    - No external API calls, no AI, no analytics
    - Friction lives at the user's deliberate moment (the reflect/release loop), not in the mechanics. Make the mechanics effortless; keep the threshold weighted
    - The 7-item capacity cap is sacred — do not increase it
-   - Aesthetic: warm-dark earthen tones (#2D2A26, #E6E2D3, #FFBF00). No SaaS blue. No gradients.
+   - Aesthetic: warm-dark earthen tones (the variables at the top of `app.css`). No SaaS blue. No gradients.
    - Microcopy tone: "one who laughs" — funny, direct, philosophically deep, never academic
 
 ## Implementation pattern

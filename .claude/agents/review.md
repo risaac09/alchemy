@@ -31,9 +31,7 @@ You are reviewing the Alchemy codebase. Read CLAUDE.md first for design principl
 - Modal not trapping focus for keyboard users
 
 ### 4. Performance
-- `renderInbox()` recreates all DOM nodes on every tick (5s) — should diff or only re-render changed items
 - Image thumbnails stored as data URLs in localStorage — large thumbnails can fill quota
-- `setInterval(tick, 5000)` runs even when tab is backgrounded — consider `requestAnimationFrame` or `document.visibilityState` check
 
 ### 5. PWA
 - Service worker cache version matches deployed assets

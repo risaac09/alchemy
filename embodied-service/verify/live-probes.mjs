@@ -82,7 +82,7 @@ if (BASE) {
   const r = await fetch("https://api.anthropic.com/v1/messages", {
     method: "POST",
     headers: { "content-type": "application/json", "x-api-key": KEY, "anthropic-version": "2023-06-01" },
-    body: JSON.stringify({ model: "claude-opus-4-8", max_tokens: 1024, thinking: { type: "adaptive" }, system: SYSTEM_PROMPT, messages: warm }),
+    body: JSON.stringify({ model: "claude-opus-4-8", max_tokens: 4096, thinking: { type: "adaptive" }, system: SYSTEM_PROMPT, messages: warm }),
   });
   const data = await r.json();
   const text = (data.content || []).filter((b) => b.type === "text").map((b) => b.text).join("").trim();

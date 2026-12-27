@@ -47,7 +47,7 @@ export async function generateReflection(env, { text, soma, history = [] }) {
       },
       body: JSON.stringify({
         model: MODEL,
-        max_tokens: 1024,
+        max_tokens: 4096, // thinking counts toward this
         thinking: { type: "adaptive" },
         system: SYSTEM_PROMPT,
         messages: [...history, { role: "user", content: buildUserContent(text, soma) }],
