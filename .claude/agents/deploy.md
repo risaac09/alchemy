@@ -13,7 +13,7 @@ You are deploying Alchemy to GitHub Pages.
    git diff
    ```
 
-2. **Bump service worker cache version** if any cached assets changed (app.css, app.js, index.html, icons):
+2. **Bump service worker cache version** if any file in the `ASSETS` list of `sw.js` changed:
    - In `sw.js`, increment the version number in `CACHE_NAME` (e.g., `alchemy-v3` -> `alchemy-v4`)
    - This forces existing PWA installations to re-download the app shell
 

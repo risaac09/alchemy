@@ -48,7 +48,7 @@ async function call(system, userText) {
     },
     body: JSON.stringify({
       model: "claude-opus-4-8",
-      max_tokens: 1024,
+      max_tokens: 4096,
       thinking: { type: "adaptive" },
       system,
       messages: [{ role: "user", content: userText }],

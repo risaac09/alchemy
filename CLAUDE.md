@@ -44,7 +44,7 @@ Constants, state shapes, the view state machine, and the feature list all live i
 
 ## Deployment
 
-Push to `main`. GitHub Pages auto-deploys. Bump the service worker cache version in `sw.js` when deploying breaking changes, or clients keep serving the old shell. Bump `VERSION` in `app.js` for feature additions.
+Push to `main`. GitHub Pages auto-deploys. Bump `CACHE_NAME` in `sw.js` with every change to a file in its `ASSETS` list: the app shell is served cache-first, so clients keep the old files until that name changes. Bump `VERSION` in `app.js` for feature additions.
 
 ## Testing
 

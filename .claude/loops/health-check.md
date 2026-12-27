@@ -15,7 +15,7 @@ Run these checks and report only failures:
    node -e "const m = require('./manifest.json'); if (!m.share_target || !m.icons?.length) throw 'bad manifest'"
    ```
 
-3. **All assets exist:** Check that `index.html`, `app.css`, `app.js`, `sw.js`, `manifest.json`, `icon-192.png`, `icon-512.png` all exist.
+3. **All assets exist:** Check that `sw.js` and every file in its `ASSETS` array exist.
 
 4. **Service worker caches correct files:** Read `sw.js`, verify the `ASSETS` array matches the actual files in the directory.
 

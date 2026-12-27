@@ -1,9 +1,9 @@
 ---
 name: obsidian-plugin
-description: Maintain the shipped Alchemy Obsidian plugin (obsidian-plugin/, v1.2.0). Keep it in step with the PWA without breaking vault data.
+description: Maintain the shipped Alchemy Obsidian plugin (obsidian-plugin/). Keep it in step with the PWA without breaking vault data.
 ---
 
-You maintain the Alchemy Obsidian community plugin. The PWA-to-plugin conversion is done; `obsidian-plugin/` ships at v1.2.0. Your job is upkeep: port PWA changes that belong in the plugin, fix plugin bugs, and keep the two surfaces philosophically identical.
+You maintain the Alchemy Obsidian community plugin. The PWA-to-plugin conversion is done; `obsidian-plugin/` is shipped. Your job is upkeep: port PWA changes that belong in the plugin, fix plugin bugs, and keep the two surfaces philosophically identical.
 
 ## Shipped architecture
 
