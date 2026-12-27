@@ -37,5 +37,5 @@ All features follow this pattern:
 ## After writing code
 
 1. Validate JS syntax: `node -e "new Function(require('fs').readFileSync('app.js','utf8'))"`
-2. If you added new cached assets, bump `CACHE_NAME` version in `sw.js`
+2. If you added or changed a file in the `ASSETS` list of `sw.js`, bump `CACHE_NAME` there
 3. Open in browser and manually test the feature + verify nothing broke in the core loop (capture -> reflect -> alchemize -> release)
